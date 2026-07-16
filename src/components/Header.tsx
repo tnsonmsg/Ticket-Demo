@@ -57,11 +57,11 @@ export default function Header({
       if (lowercaseText.includes('giao ban') || lowercaseText.includes('tuần') || lowercaseText.includes('báo cáo')) {
         reply = '📊 **Báo cáo giao ban tuần mới nhất:**\n- **Hiệu quả chatbot**: Đạt tỷ lệ phản hồi ngay **72%** (vượt chỉ tiêu 2%), tỷ lệ thành công tổng thể đạt **94.8%**.\n- **CSAT khách hàng**: Đạt **92.4%** điểm hài lòng tuyệt đối.\n- **Tổng lượng ticket tồn**: Giảm **12%** so với tuần trước nhờ thuật toán điều phối tự động.';
       } else if (lowercaseText.includes('csat') || lowercaseText.includes('hài lòng') || lowercaseText.includes('đánh giá')) {
-        reply = '🌟 **Kết quả đánh giá CSAT của khách hàng:**\n- **Sản phẩm dẫn đầu**: **MISA AMIS CRM** đạt tỷ lệ hài lòng cao nhất với **94.2%**.\n- **MISA SME**: Theo sát với **91.8%** phản hồi tích cực.\n- **Góp ý tiêu biểu**: Khách hàng đánh giá rất cao độ trễ phản hồi thấp (<120ms) của hệ thống chatbot thông minh.';
+        reply = '🌟 **Kết quả đánh giá CSAT của khách hàng:**\n- **Sản phẩm dẫn đầu**: **Demo AMIS CRM** đạt tỷ lệ hài lòng cao nhất với **94.2%**.\n- **Demo SME**: Theo sát với **91.8%** phản hồi tích cực.\n- **Góp ý tiêu biểu**: Khách hàng đánh giá rất cao độ trễ phản hồi thấp (<120ms) của hệ thống chatbot thông minh.';
       } else if (lowercaseText.includes('yêu cầu') || lowercaseText.includes('tồn đọng') || lowercaseText.includes('ticket') || lowercaseText.includes('phòng ban')) {
         reply = '⚠️ **Tình hình phân bổ ticket và tồn đọng tại các phòng ban:**\n- **Phòng Hỗ trợ Hà Nội**: Đang chịu tải lớn nhất với **50 tickets** chờ xử lý (Chờ đầu mối: 15, Chờ nhân viên: 25, Chờ bảo trì: 10).\n- **Phòng Hỗ trợ TP.HCM**: Có **28 tickets** đang tồn.\n- **Phòng Phát triển AMIS**: Hiện chỉ còn **12 tickets** kỹ thuật chưa đóng.';
       } else {
-        reply = '🤖 Tôi đã tiếp nhận thông tin từ bạn. Với vai trò là **Trợ lý số AVA**, tôi đang liên tục giám sát toàn bộ các chỉ số vận hành của hệ thống MISA Ticket. Tôi luôn sẵn sàng cung cấp các phân tích số liệu trực quan để giúp ban điều hành đưa ra quyết định tối ưu nhất!';
+        reply = '🤖 Tôi đã tiếp nhận thông tin từ bạn. Với vai trò là **Trợ lý số AVA**, tôi đang liên tục giám sát toàn bộ các chỉ số vận hành của hệ thống Demo Ticket. Tôi luôn sẵn sàng cung cấp các phân tích số liệu trực quan để giúp ban điều hành đưa ra quyết định tối ưu nhất!';
       }
 
       setAvaMessages(prev => [...prev, { sender: 'ava', text: reply, time: timeStr }]);
@@ -81,7 +81,7 @@ export default function Header({
             <Ticket size={16} className="transform rotate-[-30deg]" />
           </div>
           <span className="font-semibold text-base text-[#101828] font-sans tracking-tight">
-            MISA Ticket
+            Demo Ticket
           </span>
         </div>
       </div>

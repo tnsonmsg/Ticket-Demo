@@ -21,7 +21,7 @@ export default function App() {
   // User Profile
   const [currentUser] = useState<UserProfile>({
     name: 'Lê Minh Nguyệt',
-    email: 'lmnguyet@software.misa.com.vn',
+    email: 'lmnguyet@software.Demo.com.vn',
     avatarUrl: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=120'
   });
 
@@ -47,12 +47,12 @@ export default function App() {
 
   // Mock settings values
   const [settingsForm, setSettingsForm] = useState({
-    systemName: 'MISA Ticket Dashboard',
+    systemName: 'Demo Ticket Dashboard',
     timezone: 'UTC +07:00 (Bangkok, Hanoi, Jakarta)',
     emailNotifications: true,
     autoAssign: true,
     apiKey: '•••••••••••••',
-    smsGateway: 'MISA SMS'
+    smsGateway: 'Demo SMS'
   });
 
   const [isAvaOpen, setIsAvaOpen] = useState(false);
@@ -60,7 +60,7 @@ export default function App() {
   const [avaMessages, setAvaMessages] = useState<AvaMessage[]>([
     { 
       sender: 'ava', 
-      text: 'Xin chào! Tôi là AVA, Trợ lý số thông minh hỗ trợ vận hành MISA Ticket. Tôi có thể giúp bạn phân tích số lượng yêu cầu, đánh giá CSAT hoặc báo cáo giao ban tuần mới nhất. Hãy hỏi tôi nhé! 👋', 
+      text: 'Xin chào! Tôi là AVA, Trợ lý số thông minh hỗ trợ vận hành Demo Ticket. Tôi có thể giúp bạn phân tích số lượng yêu cầu, đánh giá CSAT hoặc báo cáo giao ban tuần mới nhất. Hãy hỏi tôi nhé! 👋', 
       time: 'Vừa xong' 
     }
   ]);
@@ -120,7 +120,7 @@ export default function App() {
         reply = `⚠️ **Tình hình phân bổ ticket và tồn đọng tại các phòng ban:**\n- **Phòng Hỗ trợ Hà Nội**: Đang chịu tải lớn nhất với **50 tickets** chờ xử lý (Chờ đầu mối: 15, Chờ nhân viên: 25, Chờ bảo trì: 10).\n- **Phòng Hỗ trợ TP.HCM**: Có **28 tickets** đang tồn.\n- **Phòng Phát triển AMIS**: Hiện chỉ còn **12 tickets** kỹ thuật chưa đóng.`;
         thought = `• Đang tải cơ cấu phân bố ticket tồn theo phòng ban...\n• Thống kê chi tiết tại các đầu cầu Hà Nội, TP.HCM và Khối sản xuất.\n• Hoàn tất báo cáo phân bổ.`;
       } else {
-        reply = `🤖 Tôi đã tiếp nhận thông tin từ bạn: "${text}". Với vai trò là **Trợ lý số AVA**, tôi đang liên tục giám sát toàn bộ các chỉ số vận hành của hệ thống MISA Ticket. Tôi luôn sẵn sàng cung cấp các phân tích số liệu trực quan để giúp ban điều hành đưa ra quyết định tối ưu nhất!\n\nBạn có thể thử các đề xuất phân tích nhanh ở trên như **Báo cáo 1 trang**, **Phân tích CSAT**, hoặc **Phân tích ART** để xem số liệu phân tích chuyên sâu chi tiết.`;
+        reply = `🤖 Tôi đã tiếp nhận thông tin từ bạn: "${text}". Với vai trò là **Trợ lý số AVA**, tôi đang liên tục giám sát toàn bộ các chỉ số vận hành của hệ thống Demo Ticket. Tôi luôn sẵn sàng cung cấp các phân tích số liệu trực quan để giúp ban điều hành đưa ra quyết định tối ưu nhất!\n\nBạn có thể thử các đề xuất phân tích nhanh ở trên như **Báo cáo 1 trang**, **Phân tích CSAT**, hoặc **Phân tích ART** để xem số liệu phân tích chuyên sâu chi tiết.`;
         thought = `• Đang nhận diện nội dung yêu cầu từ người dùng...\n• Đối chiếu từ khóa không khớp kịch bản phân tích nhanh.\n• Đề xuất người dùng sử dụng phím tắt gợi ý phân tích nâng cao.`;
       }
 
@@ -168,8 +168,8 @@ export default function App() {
         reply = `🤖 **AVA Phân tích Cơ cấu tồn đọng theo Khối sản phẩm:**\n\n1. **Khối TCKT Doanh nghiệp**: Chiếm tỷ trọng cao nhất với **45%** lượng tồn đọng.\n2. **Hành chính Sự nghiệp**: Chiếm **30%**.\n3. **Khuyến nghị**: Cần điều phối khẩn cấp 2 nhân sự từ khối Bán lẻ sang hỗ trợ khối TCKT trong tuần tới.`;
         thought = `• Phân loại cơ cấu ticket chưa giải quyết theo từng khối kinh doanh...\n• Xác định khối TCKT Doanh nghiệp chiếm tỷ trọng cao nhất (45% lượng tồn).\n• Đưa ra phương án nhân sự: Khuyến nghị điều phối tạm thời 2 nhân sự từ khối Bán lẻ sang hỗ trợ.\n• Hoàn tất phân tích.`;
       } else if (titleLower.includes('tồn theo sản phẩm') || titleLower.includes('sản phẩm tuần')) {
-        reply = `🤖 **AVA Phân tích Top sản phẩm tồn đọng nhiều nhất:**\n\n1. **MISA AMIS CRM**: Đứng đầu với **25 tickets** tồn.\n2. **MISA SME**: **20 tickets** tồn.\n3. **Giải pháp**: Đã lên lịch họp giao ban khẩn cấp với Product Owner của AMIS CRM để tối ưu hóa quy trình đóng ticket kỹ thuật.`;
-        thought = `• Đang thống kê chi tiết số lượng tồn đọng trên từng sản phẩm đầu mục tuần 24...\n• Nhận diện top sản phẩm tồn đọng: MISA AMIS CRM (25 tickets), MISA SME (20 tickets).\n• Lên kế hoạch đề xuất họp bàn với Product Owner để cải tiến quy trình kỹ thuật.\n• Hoàn tất báo cáo chi tiết.`;
+        reply = `🤖 **AVA Phân tích Top sản phẩm tồn đọng nhiều nhất:**\n\n1. **Demo AMIS CRM**: Đứng đầu với **25 tickets** tồn.\n2. **Demo SME**: **20 tickets** tồn.\n3. **Giải pháp**: Đã lên lịch họp giao ban khẩn cấp với Product Owner của AMIS CRM để tối ưu hóa quy trình đóng ticket kỹ thuật.`;
+        thought = `• Đang thống kê chi tiết số lượng tồn đọng trên từng sản phẩm đầu mục tuần 24...\n• Nhận diện top sản phẩm tồn đọng: Demo AMIS CRM (25 tickets), Demo SME (20 tickets).\n• Lên kế hoạch đề xuất họp bàn với Product Owner để cải tiến quy trình kỹ thuật.\n• Hoàn tất báo cáo chi tiết.`;
       } else {
         reply = `🤖 **AVA Phân tích thông tin biểu đồ "${reportTitle}":**\n\nHệ thống ghi nhận toàn bộ số liệu của biểu đồ hoạt động này đang ở mức tối ưu cao. Mọi chỉ số vận hành đều bám sát cam kết chất lượng dịch vụ SLA và đạt mức hài lòng xuất sắc!`;
         thought = `• Đang quét qua dữ liệu biểu đồ "${reportTitle}"...\n• Kiểm tra tính nhất quán của dữ liệu đối chiếu với hạn mức SLA.\n• Phân tích hoàn tất.`;
@@ -329,8 +329,8 @@ export default function App() {
                     <div className="divide-y divide-[#E9EAEB]">
                       {[
                         { user: 'Nguyễn Văn Hải', rating: 5, comment: 'Hệ thống hỗ trợ cực kỳ nhanh, chatbot thông minh hướng dẫn chuẩn xác', time: '10 phút trước', product: 'AMIS Kế toán' },
-                        { user: 'Trần Thị Mai', rating: 4, comment: 'Hỗ trợ nhiệt tình nhưng thời gian kết nối tổng đài viên hơi lâu chút', time: '1 giờ trước', product: 'MISA meInvoice' },
-                        { user: 'Lê Hoàng Long', rating: 5, comment: 'Quá nhanh và chuyên nghiệp, cảm ơn đội ngũ kỹ thuật', time: '3 giờ trước', product: 'MISA SME 2023' },
+                        { user: 'Trần Thị Mai', rating: 4, comment: 'Hỗ trợ nhiệt tình nhưng thời gian kết nối tổng đài viên hơi lâu chút', time: '1 giờ trước', product: 'Demo meInvoice' },
+                        { user: 'Lê Hoàng Long', rating: 5, comment: 'Quá nhanh và chuyên nghiệp, cảm ơn đội ngũ kỹ thuật', time: '3 giờ trước', product: 'Demo SME 2023' },
                         { user: 'Đặng Kim Anh', rating: 2, comment: 'Bot không giải quyết được lỗi đặc thù này, cần chuyển nhân viên nhanh hơn', time: '5 giờ trước', product: 'AMIS Kế toán HKD' }
                       ].map((item, idx) => (
                         <div key={idx} className="py-4 flex flex-col gap-1 hover:bg-[#EEF2FF]/10 rounded px-2 transition-colors">
@@ -431,10 +431,10 @@ export default function App() {
                   </thead>
                   <tbody>
                     {[
-                      { name: 'Lê Minh Nguyệt', email: 'lmnguyet@software.misa.com.vn', role: 'Quản trị viên', dept: 'Bộ phận Công nghệ', status: 'Đang hoạt động', active: true },
-                      { name: 'Nguyễn Văn Minh', email: 'nvminh@support.misa.com.vn', role: 'Đầu mối HN', dept: 'Phòng Hỗ trợ Hà Nội', status: 'Đang hoạt động', active: true },
-                      { name: 'Trần Thị Thu Thảo', email: 'ttthao@support.misa.com.vn', role: 'Đầu mối HCM', dept: 'Phòng Hỗ trợ TP.HCM', status: 'Đang hoạt động', active: true },
-                      { name: 'Phạm Văn Nam', email: 'pvnam@dev.misa.com.vn', role: 'Kỹ thuật', dept: 'Phòng Phát triển AMIS', status: 'Vắng mặt', active: false }
+                      { name: 'Lê Minh Nguyệt', email: 'lmnguyet@software.Demo.com.vn', role: 'Quản trị viên', dept: 'Bộ phận Công nghệ', status: 'Đang hoạt động', active: true },
+                      { name: 'Nguyễn Văn Minh', email: 'nvminh@support.Demo.com.vn', role: 'Đầu mối HN', dept: 'Phòng Hỗ trợ Hà Nội', status: 'Đang hoạt động', active: true },
+                      { name: 'Trần Thị Thu Thảo', email: 'ttthao@support.Demo.com.vn', role: 'Đầu mối HCM', dept: 'Phòng Hỗ trợ TP.HCM', status: 'Đang hoạt động', active: true },
+                      { name: 'Phạm Văn Nam', email: 'pvnam@dev.Demo.com.vn', role: 'Kỹ thuật', dept: 'Phòng Phát triển AMIS', status: 'Vắng mặt', active: false }
                     ].map((user, idx) => (
                       <tr key={idx} className="border-b border-[#E9EAEB] hover:bg-[#EEF2FF]/10">
                         <td className="p-3 font-semibold text-[#101828]">{user.name}</td>
@@ -467,7 +467,7 @@ export default function App() {
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div className="bg-white border border-[#E9EAEB] rounded-xl p-5 shadow-sm space-y-4">
                   <h4 className="font-bold text-sm text-[#101828]">Kiểm tra kết nối AI Gateway</h4>
-                  <p className="text-xs text-gray-500">Đo đạc độ trễ phản hồi của Chatbot MISA tới đám mây xử lý ngôn ngữ tự nhiên</p>
+                  <p className="text-xs text-gray-500">Đo đạc độ trễ phản hồi của Chatbot Demo tới đám mây xử lý ngôn ngữ tự nhiên</p>
                   <button 
                     onClick={() => alert('Đang gửi tín hiệu kiểm tra... Kết nối thành công! Độ trễ: 120ms')}
                     className="h-[32px] px-3 bg-[#3B52E3] text-white text-[13px] font-semibold rounded-[8px] cursor-pointer"
@@ -478,7 +478,7 @@ export default function App() {
 
                 <div className="bg-white border border-[#E9EAEB] rounded-xl p-5 shadow-sm space-y-4">
                   <h4 className="font-bold text-sm text-[#101828]">Đồng bộ dữ liệu phòng ban</h4>
-                  <p className="text-xs text-gray-500">Kích hoạt quá trình kéo dữ liệu tồn kho mới nhất từ máy chủ đồng bộ tập trung MISA</p>
+                  <p className="text-xs text-gray-500">Kích hoạt quá trình kéo dữ liệu tồn kho mới nhất từ máy chủ đồng bộ tập trung Demo</p>
                   <button 
                     onClick={() => alert('Đã bắt đầu đồng bộ! Quá trình hoàn tất trong 5 giây.')}
                     className="h-[32px] px-3 border border-[#D5D7DA] text-gray-700 text-[13px] font-semibold rounded-[8px] cursor-pointer"
@@ -495,7 +495,7 @@ export default function App() {
             <div className="space-y-6 animate-fade-in">
               <div>
                 <h2 className="text-xl font-bold text-[#101828] font-sans">Thiết lập chung hệ thống</h2>
-                <p className="text-xs text-[#717680] font-sans mt-0.5">Quản lý và điều chỉnh các thiết lập hệ thống MISA Ticket Dashboard</p>
+                <p className="text-xs text-[#717680] font-sans mt-0.5">Quản lý và điều chỉnh các thiết lập hệ thống Demo Ticket Dashboard</p>
               </div>
 
               {!isInSettingsDetail ? (

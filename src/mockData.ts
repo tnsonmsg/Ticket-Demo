@@ -343,15 +343,15 @@ export const backlogByProductBlockData: BacklogByProductBlock[] = [
 
 export const backlogByProductDetailData: BacklogByProductDetail[] = [
   { productName: 'AMIS Kế toán', count: 19, percentage: 26.0 },
-  { productName: 'MISA meInvoice hóa đơn đầu ra', count: 13, percentage: 17.8 },
-  { productName: 'MISA SME 2023', count: 12, percentage: 16.4 },
-  { productName: 'MISA eShop v2', count: 6, percentage: 8.2 },
-  { productName: 'MISA eSign', count: 5, percentage: 6.8 },
-  { productName: 'MISA Cukcuk', count: 4, percentage: 5.5 },
+  { productName: 'Demo meInvoice hóa đơn đầu ra', count: 13, percentage: 17.8 },
+  { productName: 'Demo SME 2023', count: 12, percentage: 16.4 },
+  { productName: 'Demo eShop v2', count: 6, percentage: 8.2 },
+  { productName: 'Demo eSign', count: 5, percentage: 6.8 },
+  { productName: 'Demo Cukcuk', count: 4, percentage: 5.5 },
   { productName: 'AMIS Kế toán HKD', count: 3, percentage: 4.1 },
-  { productName: 'MISA meInvoice hóa đơn đầu vào', count: 3, percentage: 4.1 },
-  { productName: 'MISA ASP', count: 2, percentage: 2.7 },
-  { productName: 'MISA EMIS Khoản thu', count: 2, percentage: 2.7 },
-  { productName: 'MISA EMIS Thiết bị', count: 2, percentage: 2.7 },
-  { productName: 'MISA Panda.net 2021', count: 2, percentage: 2.7 }
+  { productName: 'Demo meInvoice hóa đơn đầu vào', count: 3, percentage: 4.1 },
+  { productName: 'Demo ASP', count: 2, percentage: 2.7 },
+  { productName: 'Demo EMIS Khoản thu', count: 2, percentage: 2.7 },
+  { productName: 'Demo EMIS Thiết bị', count: 2, percentage: 2.7 },
+  { productName: 'Demo Panda.net 2021', count: 2, percentage: 2.7 }
 ];
